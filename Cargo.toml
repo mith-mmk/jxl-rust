@@ -1,0 +1,22 @@
+[package]
+name = "jxl-rust"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.91"
+publish = false
+license = "MIT"
+description = "Pure Rust JPEG XL codec foundation (codec implementation pending)"
+repository = "https://github.com/mith-mmk/jxl-rust"
+readme = "README.md"
+
+[features]
+default = []
+decode = []
+encode = []
+simd = []
+multithread = []
+brob = []
+
+[dependencies]
+
+[workspace]
